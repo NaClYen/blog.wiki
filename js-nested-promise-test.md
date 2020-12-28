@@ -1,4 +1,4 @@
-最近想讓大量串接的 Promise 需要盡可能及時中斷, 到處寫 `if(xxx) return XXX` 又太阿雜, 就試試看類似 try-catch 的框架, 可行!
+最近想讓大量串接的 Promise 可以及時中斷, 到處寫 `if(xxx) return XXX` 又太阿雜, 就試試看類似 try-catch 的框架, 可行!
 
 ```javascript=
 class NestedPromiseTest {
