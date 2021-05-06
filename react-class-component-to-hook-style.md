@@ -192,7 +192,7 @@ function AccountReplacer(props: IProps) {
         localStorage.setItem(kLastAccountKey, account);
     }, [account]);
 
-    // 刷新 final url (is needed)
+    // 刷新 final url
     useEffect(() => {
         setFinalUrl(combineFinalUrl(srcUrl, account));
     }, [srcUrl, account]);
